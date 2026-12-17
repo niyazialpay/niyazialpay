@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Niyazi ??
+# Hi, I'm Niyazi 👋
 
 ### Software Developer · DevOps Enthusiast
 
@@ -16,16 +16,16 @@ My primary development ecosystem is **PHP and Laravel**, supported by hands-on e
 
 ## About Me
 
-* ?? Developing backend applications with **PHP, Laravel and REST APIs**
-* ?? Building [AlphaPanel](https://github.com/Alpha-Panel/AlphaPanel), an open-source and Docker-native web hosting control panel
-* ?? Building cross-platform apps with **Flutter**: [AlphaMessage](https://alphamessage.net), [AlphaEditor](https://alphaeditor.net) and [AlphaTeach](https://alphateach.net)
-* ?? Working with **Linux, Docker and self-hosted infrastructure**
-* ?? Interested in **DevOps, CI/CD, automation and system administration**
-* ?? Experienced with DNS, reverse proxies, VPN technologies and network management
-* ?? Interested in application security, authentication systems and server hardening
-* ?? Exploring electronics, embedded systems and hardware projects
-* ?? Playing violin and piano, and exploring music production
-* ?? Currently exploring **Go, distributed systems and AI integrations**
+* 💻 Developing backend applications with **PHP, Laravel and REST APIs**
+* 🚀 Building [AlphaPanel](https://github.com/Alpha-Panel/AlphaPanel), an open-source and Docker-native web hosting control panel
+* 📱 Building cross-platform apps with **Flutter**: [AlphaMessage](https://alphamessage.net), [AlphaEditor](https://alphaeditor.net) and [AlphaTeach](https://alphateach.net)
+* 🐧 Working with **Linux, Docker and self-hosted infrastructure**
+* ⚙️ Interested in **DevOps, CI/CD, automation and system administration**
+* 🌐 Experienced with DNS, reverse proxies, VPN technologies and network management
+* 🔐 Interested in application security, authentication systems and server hardening
+* 🔌 Exploring electronics, embedded systems and hardware projects
+* 🎻 Playing violin and piano, and exploring music production
+* 🌱 Currently exploring **Go, distributed systems and AI integrations**
 
 ## Technologies
 
@@ -216,13 +216,13 @@ Key capabilities include:
 
 ## Blogs
 
-* ?? [Niyazi.Net](https://niyazi.net) - Programming, software and technology
-* ?? [XSayfa](https://xsayfa.com) - Science, technology, art and culture
-* ?? [BirDergi](https://birdergi.org) - BirDer Association's digital magazine featuring e-magazine issues and articles published online
+* 📝 [Niyazi.Net](https://niyazi.net) — Programming, software and technology
+* 🌍 [XSayfa](https://xsayfa.com) — Science, technology, art and culture
+* 📰 [BirDergi](https://birdergi.org) — BirDer Association’s digital magazine featuring e-magazine issues and articles published online
 
 ## Personal Projects
 
-* ?? [Moodart](https://moodart.net) - E-commerce platform
+* 🛒 [Moodart](https://moodart.net) — E-commerce platform
 
 ## Connect With Me
 
